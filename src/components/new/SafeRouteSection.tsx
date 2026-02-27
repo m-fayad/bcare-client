@@ -58,7 +58,7 @@ const SafeRouteSection: React.FC = () => {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
-          className="text-3xl md:text-5xl font-bold text-center text-[#146394] mb-20 md:mb-24"
+          className="text-3xl md:text-5xl font-extrabold text-center text-[#146394] mb-20 md:mb-24"
         >
           طريقك آمن مع بي كير
         </motion.h2>
