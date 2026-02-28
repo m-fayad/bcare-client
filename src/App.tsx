@@ -19,6 +19,7 @@ import IconButton from "@mui/material/IconButton";
 import Chat from "./components/VSC-client/Chat";
 import CloseIcon from "@mui/icons-material/Close";
 import WhatsAppIcon from "@mui/icons-material/WhatsApp";
+import { HeadsetMic } from "@mui/icons-material";
 
 function App() {
   useSignals();
@@ -133,14 +134,10 @@ function App() {
 
       {visitor.value.messages && (
         <div
-          className={`z-10 fixed transition-all right-5 lg:right-9 bottom-20 lg:bottom-9 cursor-pointer grid place-items-center`}
+          className={`bg-[var(--color-primary-orange)] p-3 rounded-full z-50 fixed transition-all right-5 lg:right-9 bottom-20 lg:bottom-9 cursor-pointer grid place-items-center`}
           onClick={() => (isChat.value = !isChat.value)}
         >
-          <img
-            className="h-16"
-            src="/assets/images/new/SPL_AR.png"
-            alt="chat assistant image"
-          />
+          <HeadsetMic sx={{ fontSize: "2rem", color: "white" }} />
           {isNewMessage.value > 0 && (
             <div className="absolute text-[10px] font-bold -top-1 right-0 w-4 h-4 rounded-full flex justify-center items-center text-white bg-orange-500">
               {isNewMessage.value}
